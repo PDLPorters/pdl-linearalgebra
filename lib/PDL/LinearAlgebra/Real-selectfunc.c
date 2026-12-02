@@ -13,11 +13,13 @@ int xerbla_64_(char *sub, int *info) { return 0; }
 #define SEL_FUNC2(letter, letter2, type, args, push) \
   static SV* letter ## letter2 ## select_func = NULL; \
   void letter ## letter2 ## select_func_set(SV* func) { \
+    dTHX ; \
     if (letter ## letter2 ## select_func) SvREFCNT_dec(letter ## letter2 ## select_func); \
     SvREFCNT_inc(letter ## letter2 ## select_func = func); \
   } \
   PDL_Long letter ## letter2 ## select_wrapper args \
   { \
+    dTHX ; \
     dSP ; \
     ENTER ; \
     SAVETMPS ; \

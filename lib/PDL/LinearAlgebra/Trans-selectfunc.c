@@ -14,6 +14,7 @@ int xerbla_64_(char *sub, int *info) { return 0; }
 
 void dfunc_wrapper(void *p, integer n, SV* dfunc)
 {
+   dTHX;
    dSP ;
    PDL_Indx odims[] = {0};
    PDL_Indx nat_dims[] = {n};
