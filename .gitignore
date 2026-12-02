@@ -7,7 +7,7 @@ lib/PDL/LinearAlgebra/Real.xs
 lib/PDL/LinearAlgebra/Trans.c
 lib/PDL/LinearAlgebra/Trans.pm
 lib/PDL/LinearAlgebra/Trans.xs
-**/*-pp-*.c
+**/*-pp-*.[ch]
 **/*.o*
 **/*.bs
 **/*.gcda
